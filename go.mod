@@ -1,6 +1,6 @@
 module github.com/firebolt-db/firebolt-go-sdk
 
-go 1.24.9
+go 1.25
 
 require github.com/xwb1989/sqlparser v0.0.0-20180606152119-120387863bf2
 
@@ -15,7 +15,7 @@ require (
 	github.com/andybalholm/brotli v1.1.1 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/kisielk/errcheck v1.9.0 // indirect
-	github.com/klauspost/compress v1.18.2 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/parquet-go/bitpack v1.0.0 // indirect
 	github.com/parquet-go/jsonlite v1.0.0 // indirect
 	github.com/pierrec/lz4/v4 v4.1.21 // indirect
